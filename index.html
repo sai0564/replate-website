@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RePlate - Reduce food waste by connecting food donors with NGOs, volunteers, and communities in need.">
+  <title>RePlate | Save Food. Feed Communities.</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <i class="ph-fill ph-leaf"></i> RePlate
+      </a>
+      
+      <div class="mobile-toggle" id="mobile-toggle">
+        <i class="ph ph-list"></i>
+      </div>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#volunteer">Volunteer</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#contact" class="btn btn-outline">Request Pickup</a>
+          <a href="#donate" class="btn btn-primary" onclick="showToast('Thank you for choosing to donate!')">Donate Food</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content reveal">
+        <h1>Save Food. <span>Feed Communities.</span></h1>
+        <p>Join the movement to reduce food waste. We connect food donors with NGOs and volunteers to ensure surplus food reaches those in need.</p>
+        <div class="hero-btns">
+          <a href="#donate" class="btn btn-primary" onclick="showToast('Redirecting to donation portal...')">
+            Donate Food <i class="ph-bold ph-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-white">
+            Request Pickup <i class="ph-bold ph-truck"></i>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h4 class="counter" data-target="2.5">0</h4>
+            <p>Million Meals</p>
+          </div>
+          <div class="stat-item">
+            <h4 class="counter" data-target="150">0</h4>
+            <p>Partner NGOs</p>
+          </div>
+          <div class="stat-item">
+            <h4 class="counter" data-target="12">0</h4>
+            <p>Active Cities</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image reveal">
+        <img src="assets/images/hero.png" alt="Volunteers distributing food">
+        <div class="trust-badge">
+          <i class="ph-fill ph-shield-check"></i>
+          <div>
+            <strong>Verified Platform</strong>
+            <p style="font-size: 0.8rem; color: var(--text-light); margin:0;">100% Secure Donations</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-image reveal">
+        <img src="assets/images/about.png" alt="RePlate Team">
+      </div>
+      <div class="about-content reveal">
+        <div class="section-title">Who We Are</div>
+        <h3>Turning Surplus Into Smiles</h3>
+        <p>Every year, millions of tons of perfectly good food go to waste while communities struggle with hunger. RePlate was founded to bridge this gap through technology and community action.</p>
+        <p>We provide a seamless platform for restaurants, event organizers, and individuals to donate surplus food, which is then quickly routed to verified NGOs and shelters via our dedicated volunteer network.</p>
+        
+        <div class="mission-vision">
+          <div class="mv-box">
+            <h4><i class="ph-fill ph-target" style="color: var(--primary)"></i> Our Mission</h4>
+            <p style="font-size: 0.9rem; margin:0;">To eliminate food waste by creating the most efficient food redistribution network globally.</p>
+          </div>
+          <div class="mv-box">
+            <h4><i class="ph-fill ph-eye" style="color: var(--primary)"></i> Our Vision</h4>
+            <p style="font-size: 0.9rem; margin:0;">A world where zero edible food is wasted and zero people go to sleep hungry.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">What We Do</h2>
+        <p class="section-desc">Comprehensive solutions for food donors, NGOs, and communities.</p>
+      </div>
+      
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ph ph-package"></i></div>
+          <h3>Food Donation</h3>
+          <p>Easy listing of surplus food from restaurants, events, and individuals with automated matching.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ph ph-handshake"></i></div>
+          <h3>NGO Partnerships</h3>
+          <p>Verified NGOs get real-time alerts for available food in their vicinity for quick collection.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ph ph-users-three"></i></div>
+          <h3>Volunteer Network</h3>
+          <p>Community members can sign up to help transport food from donors to recipients.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ph ph-calendar-check"></i></div>
+          <h3>Pickup Scheduling</h3>
+          <p>Schedule one-time or recurring food pickups tailored to your operational hours.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ph ph-heart"></i></div>
+          <h3>Community Support</h3>
+          <p>Direct assistance to vulnerable communities through organized local food drives.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ph ph-chart-line-up"></i></div>
+          <h3>Impact Tracking</h3>
+          <p>Detailed reports on food saved, meals served, and your carbon footprint reduction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-desc">A simple, transparent process to redistribute food efficiently.</p>
+      </div>
+      
+      <div class="steps-container reveal">
+        <div class="step-line"></div>
+        <div class="step">
+          <div class="step-number">1</div>
+          <h4>Register</h4>
+          <p>Sign up on our platform as a donor, NGO, or volunteer in minutes.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h4>Add Donation</h4>
+          <p>List available food items, quantity, and preferred pickup time.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h4>Match Nearby</h4>
+          <p>Our algorithm matches the donation with nearby NGOs and volunteers.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h4>Track Delivery</h4>
+          <p>Monitor the pickup and delivery process in real-time until completion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Dashboard -->
+  <section class="section section-alt" id="impact">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Our Impact</h2>
+        <p class="section-desc">Real-time statistics of how we are changing the world together.</p>
+      </div>
+      
+      <div class="dashboard-grid reveal">
+        <div class="dash-card">
+          <div class="dash-icon"><i class="ph-fill ph-bowl-food"></i></div>
+          <div class="dash-info">
+            <h4>Daily Meals Served</h4>
+            <div class="number">12,450</div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-icon"><i class="ph-fill ph-plant"></i></div>
+          <div class="dash-info">
+            <h4>Carbon Reduced (Tons)</h4>
+            <div class="number">4,200</div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-icon"><i class="ph-fill ph-users"></i></div>
+          <div class="dash-info">
+            <h4>Active Volunteers</h4>
+            <div class="number">8,150</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="tracking-widget reveal">
+        <div class="tracking-info">
+          <h3>Track Your Donation</h3>
+          <p>Enter your tracking ID to see the journey of your donated food.</p>
+        </div>
+        <div style="display: flex; gap: 12px; width: 100%; max-width: 400px;">
+          <input type="text" class="form-control" placeholder="e.g. RP-10294" style="border: none;">
+          <button class="btn btn-primary" onclick="showToast('Tracking system starting...')">Track</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">What People Say</h2>
+        <p class="section-desc">Stories from our community of donors, volunteers, and partners.</p>
+      </div>
+      
+      <div class="testimonials-grid reveal">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+          </div>
+          <p class="t-text">"RePlate has completely transformed how our restaurant handles surplus food. It's so easy to use, and knowing our food feeds families instead of landfills is incredible."</p>
+          <div class="t-author">
+            <div class="t-avatar"><i class="ph-fill ph-user-circle"></i></div>
+            <div>
+              <h5>Sarah Jenkins</h5>
+              <span>Owner, The Green Bistro</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+          </div>
+          <p class="t-text">"As a volunteer driver, I love the flexibility the platform offers. I can pick up donations on my way home from work. Highly recommend joining the network!"</p>
+          <div class="t-author">
+            <div class="t-avatar"><i class="ph-fill ph-user-circle"></i></div>
+            <div>
+              <h5>Michael Chang</h5>
+              <span>Community Volunteer</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+          </div>
+          <p class="t-text">"The reliable food deliveries we receive through RePlate have allowed us to serve 30% more people in our local community center."</p>
+          <div class="t-author">
+            <div class="t-avatar"><i class="ph-fill ph-user-circle"></i></div>
+            <div>
+              <h5>Elena Rodriguez</h5>
+              <span>Director, Hope Shelter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer Page Section -->
+  <section class="section volunteer-section" id="volunteer">
+    <div class="container reveal">
+      <h2 class="section-title">Become a Food Hero</h2>
+      <p class="section-desc" style="max-width: 600px; margin: 0 auto;">Join our community of passionate volunteers. Whether you have a vehicle for transport or time to help pack boxes, your contribution matters.</p>
+      
+      <div class="volunteer-benefits">
+        <div class="v-benefit"><i class="ph-fill ph-check-circle"></i> Flexible Hours</div>
+        <div class="v-benefit"><i class="ph-fill ph-check-circle"></i> Community Impact</div>
+        <div class="v-benefit"><i class="ph-fill ph-check-circle"></i> Certificate of Service</div>
+      </div>
+      
+      <a href="#contact" class="btn btn-primary" style="font-size: 1.1rem; padding: 16px 32px;">
+        Sign Up to Volunteer
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact & FAQ Section -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="faq-container reveal">
+        <h2 class="section-title">Got Questions?</h2>
+        <p class="section-desc" style="margin-bottom: 40px;">Find answers to common queries about donating and volunteering.</p>
+        
+        <div class="faq-list">
+          <div class="faq-item active">
+            <div class="faq-question">What kind of food can I donate? <i class="ph-bold ph-caret-down"></i></div>
+            <div class="faq-answer">We accept unserved, freshly prepared food, packaged dry goods, and fresh produce. All prepared food must be stored at safe temperatures prior to pickup.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">Is there a minimum quantity for pickup? <i class="ph-bold ph-caret-down"></i></div>
+            <div class="faq-answer">For individual donors, we suggest a minimum of 10 meals to optimize our volunteer logistics. However, smaller donations can be dropped off at our community hubs.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">How do you ensure food safety? <i class="ph-bold ph-caret-down"></i></div>
+            <div class="faq-answer">All our volunteers are trained in food safety handling. We use insulated bags for transport and strictly adhere to the 2-hour safety window for perishable goods.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">Can NGOs partner with RePlate? <i class="ph-bold ph-caret-down"></i></div>
+            <div class="faq-answer">Yes! Registered NGOs and shelters can sign up to receive food. We conduct a verification process to ensure food reaches the right beneficiaries.</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact-form reveal">
+        <h3 style="font-size: 1.75rem; margin-bottom: 24px;">Get in Touch</h3>
+        <form onsubmit="event.preventDefault(); showToast('Message sent successfully! We will get back to you soon.'); this.reset();">
+          <div class="form-group">
+            <label>Name / Organization</label>
+            <input type="text" class="form-control" required placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" class="form-control" required placeholder="john@example.com">
+          </div>
+          <div class="form-group">
+            <label>Interest</label>
+            <select class="form-control">
+              <option>Donate Food</option>
+              <option>Become a Volunteer</option>
+              <option>NGO Partnership</option>
+              <option>General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea class="form-control" required placeholder="How can we help you?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#" class="logo" style="color: white;">
+            <i class="ph-fill ph-leaf"></i> RePlate
+          </a>
+          <p>Connecting food surplus with those in need. Let's work together to build a sustainable, zero-waste future.</p>
+          <div class="social-links">
+            <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+            <a href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+            <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+            <a href="#"><i class="ph-fill ph-linkedin-logo"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#impact">Impact Report</a></li>
+            <li><a href="#services">Services</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Food Safety Guide</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Stay Updated</h4>
+          <p style="color: #94A3B8; font-size: 0.9rem;">Subscribe to our newsletter for updates and community stories.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Email Address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 RePlate Foundation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
